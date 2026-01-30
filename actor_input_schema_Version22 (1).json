@@ -1,0 +1,30 @@
+{
+  "title": "Input schema of the Niche Crypto Governance scraper",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "Seed URLs to crawl (DAO proposal pages, Snapshot spaces, governance forums, GitHub proposal URLs).",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://snapshot.org/#/yam.eth"
+        }
+      ]
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max Requests per Crawl",
+      "type": "integer",
+      "description": "Maximum number of requests that can be made by this crawler.",
+      "default": 200
+    },
+    "useBrowser": {
+      "title": "Use Playwright (for client-side pages)",
+      "type": "boolean",
+      "description": "If true, use PlaywrightCrawler instead of CheerioCrawler (required for Snapshot client-side rendering).",
+      "default": false
+    }
+  }
+}

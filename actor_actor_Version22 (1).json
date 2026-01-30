@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "Niche Crypto Governance scraper",
+  "title": "Niche Crypto Governance scraper",
+  "description": "Scraper for crypto governance proposals (Snapshot, forums, GitHub proposals, DAO proposal pages) to collect metadata: title, author, date, choices, votes, summary, links.",
+  "version": "0.0",
+  "meta": {
+    "templateId": "ai-generated-actor",
+    "generatedBy": "Gpt-4o-mini"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

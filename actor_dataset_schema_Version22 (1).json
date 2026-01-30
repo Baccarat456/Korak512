@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["title", "platform", "proposal_id", "date", "author", "total_votes", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": { "label": "Title", "format": "text" },
+          "platform": { "label": "Platform", "format": "text" },
+          "proposal_id": { "label": "Proposal ID", "format": "text" },
+          "date": { "label": "Date", "format": "text" },
+          "author": { "label": "Author", "format": "text" },
+          "total_votes": { "label": "Total votes", "format": "text" },
+          "url": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}
